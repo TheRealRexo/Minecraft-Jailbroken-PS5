@@ -7,9 +7,9 @@
     "attribute": 0,
     "attribute2": 0,
     "attribute3": 524352,
-    "conceptId": "26384",
+    "conceptId": "26385",
     "contentBadgeType": 1,
-    "contentId": "UP9000-PPSA26384_00-ROBLOX000000000",
+    "contentId": "UP9000-PPSA26385_00-MINECRAFTBEDROCK",
     "contentVersion": "01.000.001",
     "downloadDataSize": 0,
     "gameIntent": {
@@ -22,21 +22,21 @@
     "localizedParameters": {
         "defaultLanguage": "en-US",
         "en-US": {
-            "titleName": "Roblox"
+            "titleName": "Minecraft"
         }
     },
     "masterVersion": "01.00",
     "pubtools": {
-        "creationDate": "2026-10-22 00:00:00",
+        "creationDate": "2026-12-02 00:00:00",
         "loudnessSnd0": "-28.00",
         "toolVersion": "2.00"
     },
     "requiredSystemSoftwareVersion": "0x0000000000000000",
     "sdkVersion": "0x0000000000000000",
-    "titleId": "PPSA26384",
+    "titleId": "PPSA26385",
     "versionFileUri": "",
-    "npCommunicationId": "NPCOMM-ID_NPXS26384_00",
-    "npServiceLabel": "NPXS26384",
-    "npCommunicationServiceLabel": "NPXS26384",
+    "npCommunicationId": "NPCOMM-ID_NPXS26385_00",
+    "npServiceLabel": "NPXS26385",
+    "npCommunicationServiceLabel": "NPXS26385",
     "trophyParamPath": "sce_sys/trophy/trophy00.trp"
 }
