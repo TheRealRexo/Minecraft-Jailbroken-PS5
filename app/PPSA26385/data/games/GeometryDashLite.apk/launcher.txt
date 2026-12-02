@@ -1,4 +1,0 @@
-bytes=378849809
-name=Minecraft
-id=com.mojang.minecraftpe
-icons=2
