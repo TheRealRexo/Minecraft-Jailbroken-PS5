@@ -1,0 +1,124 @@
+name: Publish Release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Release version (e.g. v1.0.0)"
+        required: true
+        default: "v1.0.0"
+      title_id:
+        description: "PS5 Title ID (e.g. PPSA26385)"
+        required: true
+        default: "PPSA26385"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Determine version and title ID
+        id: vars
+        run: |
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
+            echo "version=${{ github.event.inputs.version }}" >> $GITHUB_ENV
+            echo "title_id=${{ github.event.inputs.title_id }}" >> $GITHUB_ENV
+          else
+            echo "version=$(grep -m1 '^## ' README.md | awk '{print $2}')" >> $GITHUB_ENV
+            # Read title ID from param.json or use env default
+            echo "version=v1.0.0" >> $GITHUB_ENV
+            echo "title_id=PPSA26385" >> $GITHUB_ENV
+          fi
+          echo "version=$version" >> $GITHUB_OUTPUT
+          echo "title_id=$title_id" >> $GITHUB_OUTPUT
+
+      - name: Create app package
+        run: |
+          APP_DIR="app/${{ env.title_id }}"
+          RELEASE_FILE="${{ env.title_id }}.zip"
+          
+          if [[ -d "$APP_DIR" ]]; then
+            zip -r "$RELEASE_FILE" "$APP_DIR/" --quiet
+            echo "Created $RELEASE_FILE ($APP_DIR/)"
+          else
+            # Fallback: zip everything except .git, .github, and large files
+            find . -type f ! -path './.git/*' ! -path './.github/*' ! -name '*.apk' ! -name 'eboot.bin' ! -name '.DS_Store' -exec zip -j "$RELEASE_FILE" {} + 2>/dev/null || true
+            echo "Fallback zip created (no specific app dir found)"
+          fi
+          
+          # Show size
+          ls -lh "$RELEASE_FILE"
+          echo "size=$(stat -f%z "$RELEASE_FILE")" >> $GITHUB_ENV
+
+      - name: Compute SHA256
+        run: |
+          sha256sum "${{ env.title_id }}.zip" | awk '{print $1}' > sha256.txt
+          cat sha256.txt
+          echo "sha256=$(cat sha256.txt)" >> $GITHUB_ENV
+
+      - name: Get release body
+        id: release-body
+        run: |
+          BODY=$(awk '/^#### .*v[0-9]/,/^[^#]/' README.md | sed '$d')
+          # If no structured notes, use a simple message
+          if [[ -z "$BODY" ]]; then
+            BODY="Release ${{ env.version }} for ${{ env.title_id }}"
+          fi
+          echo "$BODY" > release-body.txt
+          echo "body<<EOF" >> $GITHUB_ENV
+          cat release-body.txt >> $GITHUB_ENV
+          echo "EOF" >> $GITHUB_ENV
+
+      - name: Check if release exists
+        id: check-release
+        run: |
+          gh release view "${{ env.version }}" --repo "${{ github.repository }}" > /dev/null 2>&1 && echo "exists=true" >> $GITHUB_OUTPUT || echo "exists=false" >> $GITHUB_OUTPUT
+
+      - name: Create or update GitHub release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          RELEASE_ARGS=(
+            "${{ env.version }}"
+            --title "${{ env.version }} — Initial Release"
+            --notes-file release-body.txt
+            "${{ env.title_id }}.zip"
+          )
+          if [[ "${{ steps.check-release.outputs.exists }}" == "true" ]]; then
+            gh release edit "${{ env.version }}" \
+              --title "${{ env.version }} — Release" \
+              --notes-file release-body.txt \
+              --draft=false \
+              "${{ env.title_id }}.zip"
+          else
+            gh release create "${{ env.version }}" \
+              --title "${{ env.version }} — Release" \
+              --notes-file release-body.txt \
+              "${{ env.title_id }}.zip"
+          fi
+          echo "release_url=https://github.com/${{ github.repository }}/releases/tag/${{ env.version }}" >> $GITHUB_ENV
+
+      - name: Update catalog listing (optional)
+        if: false
+        env:
+          GH_TOKEN: ${{ secrets.CATALOG_TOKEN }}
+        run: |
+          # Uncomment when submitting to ps5-homebrew-catalog
+          # Update apps/<TITLEID>.json in the catalog repo with new version and hash
+          echo "Catalog update skipped (not implemented for this repo)"
+
+      - name: Post summary
+        run: |
+          echo "### ✅ Release Published" >> $GITHUB_STEP_SUMMARY
+          echo "- **Version:** ${{ env.version }}"
+          echo "- **Title ID:** ${{ env.title_id }}"
+          echo "- **Package:** ${{ env.title_id }}.zip ($(echo "${{ env.size }}" | numfmt --to=iec))"
+          echo "- **SHA256:** \`${{ env.sha256 }}\`"
+          echo ""
+          echo "[View Release](${{ env.release_url }})"
