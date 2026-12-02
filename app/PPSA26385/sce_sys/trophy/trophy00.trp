@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<trophyconf>
+  <trophy>
+    <trophyid>MINE_PLAT_001</trophyid>
+    <trophytype>Platinum</trophytype>
+    <name>Platinum Trophy</name>
+    <detail>Awarded all trophies.</detail>
+    <icon>trophy_platinum.png</icon>
+    <hidden>false</hidden>
+    <progression>0</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+</trophyconf>
