@@ -3,8 +3,8 @@
   <trophy>
     <trophyid>MINE_PLAT_001</trophyid>
     <trophytype>Platinum</trophytype>
-    <name>Master Builder</name>
-    <detail>Awarded all trophies.</detail>
+    <name>Awarded all trophies</name>
+    <detail>All trophies have been awarded.</detail>
     <icon>trophy_platinum.png</icon>
     <hidden>false</hidden>
     <progression>0</progression>
@@ -14,7 +14,7 @@
     <trophyid>MINE_GOLD_001</trophyid>
     <trophytype>Gold</trophytype>
     <name>Getting an Upgrade</name>
-    <detail>Craft a pickaxe out of iron or better.</detail>
+    <detail>Construct a better pickaxe.</detail>
     <icon>trophy_gold.png</icon>
     <hidden>false</hidden>
     <progression>10</progression>
@@ -23,8 +23,8 @@
   <trophy>
     <trophyid>MINE_GOLD_002</trophyid>
     <trophytype>Gold</trophytype>
-    <name>Hot Topic</name>
-    <detail>Smelt an ingot from raw metal.</detail>
+    <name>DIAMONDS!</name>
+    <detail>Acquire diamonds with your iron tools.</detail>
     <icon>trophy_gold.png</icon>
     <hidden>false</hidden>
     <progression>20</progression>
@@ -33,8 +33,8 @@
   <trophy>
     <trophyid>MINE_GOLD_003</trophyid>
     <trophytype>Gold</trophytype>
-    <name>The Helper</name>
-    <detail>Help a villager recover from a zombie outbreak.</detail>
+    <name>The End.</name>
+    <detail>Kill the Ender Dragon.</detail>
     <icon>trophy_gold.png</icon>
     <hidden>false</hidden>
     <progression>30</progression>
@@ -43,111 +43,471 @@
   <trophy>
     <trophyid>MINE_SILVER_001</trophyid>
     <trophytype>Silver</trophytype>
-    <name>Minecraft</name>
-    <detail>Mine coal with your new pickaxe.</detail>
+    <name>Time to Mine!</name>
+    <detail>Use planks and sticks to make a pickaxe.</detail>
+    <icon>trophy_silver.png</icon>
+    <hidden>false</hidden>
+    <progression>35</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_SILVER_002</trophyid>
+    <trophytype>Silver</trophytype>
+    <name>On A Rail</name>
+    <detail>Travel by minecart to a point at least 500m in a single direction from where you started.</detail>
     <icon>trophy_silver.png</icon>
     <hidden>false</hidden>
     <progression>40</progression>
     <progressionmax>100</progressionmax>
   </trophy>
   <trophy>
-    <trophyid>MINE_SILVER_002</trophyid>
+    <trophyid>MINE_SILVER_003</trophyid>
     <trophytype>Silver</trophytype>
-    <name>Time to Mine!</name>
-    <detail>Craft a diamond pickaxe.</detail>
+    <name>Enchanter</name>
+    <detail>Construct an Enchantment Table.</detail>
+    <icon>trophy_silver.png</icon>
+    <hidden>false</hidden>
+    <progression>45</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_SILVER_004</trophyid>
+    <trophytype>Silver</trophytype>
+    <name>Rainbow Collection</name>
+    <detail>Gather all 16 colours of wool.</detail>
     <icon>trophy_silver.png</icon>
     <hidden>false</hidden>
     <progression>50</progression>
     <progressionmax>100</progressionmax>
   </trophy>
   <trophy>
-    <trophyid>MINE_SILVER_003</trophyid>
+    <trophyid>MINE_SILVER_005</trophyid>
     <trophytype>Silver</trophytype>
-    <name>On a Rail</name>
-    <detail>Place rails and mine with a minecart.</detail>
+    <name>Overkill</name>
+    <detail>Deal nine hearts of damage in a single hit.</detail>
     <icon>trophy_silver.png</icon>
     <hidden>false</hidden>
-    <progression>60</progression>
-    <progressionmax>100</progressionmax>
-  </trophy>
-  <trophy>
-    <trophyid>MINE_SILVER_004</trophyid>
-    <trophytype>Silver</trophytype>
-    <name>Return to Sender</name>
-    <detail>Deal 10 damage with a thrown egg.</detail>
-    <icon>trophy_silver.png</icon>
-    <hidden>false</hidden>
-    <progression>70</progression>
+    <progression>55</progression>
     <progressionmax>100</progressionmax>
   </trophy>
   <trophy>
     <trophyid>MINE_BRONZE_001</trophyid>
     <trophytype>Bronze</trophytype>
+    <name>Taking Inventory</name>
+    <detail>Open your inventory.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>56</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_002</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Getting Wood</name>
+    <detail>Punch a tree until the block of wood pops out.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>57</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_003</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Benchmarking</name>
+    <detail>Craft a workbench with four blocks of wooden planks.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>58</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_004</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Hot Topic</name>
+    <detail>Construct a furnace out of eight cobblestone blocks.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>59</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_005</trophyid>
+    <trophytype>Bronze</trophytype>
     <name>Acquire Hardware</name>
-    <detail>Find or craft some iron armor.</detail>
+    <detail>Smelt an iron ingot.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>60</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_006</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Time to Farm!</name>
+    <detail>Use planks and sticks to make a hoe.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>61</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_007</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Bake Bread</name>
+    <detail>Turn wheat into bread.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>62</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_008</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>The Lie</name>
+    <detail>Bake a cake using wheat, sugar, milk and eggs!</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>63</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_009</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Delicious Fish</name>
+    <detail>Catch and cook a fish!</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>64</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_010</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Time to Strike!</name>
+    <detail>Use planks and sticks to make a sword.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>65</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_011</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Monster Hunter</name>
+    <detail>Attack and destroy a monster.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>66</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_012</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Cow Tipper</name>
+    <detail>Harvest some leather.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>67</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_013</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>When Pigs Fly</name>
+    <detail>Use a saddle to ride a pig, then have the pig get hurt from fall damage while riding it.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>68</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_014</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Leader Of The Pack</name>
+    <detail>Befriend five wolves.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>69</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_015</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>MOAR Tools</name>
+    <detail>Construct one type of each tool (one pickaxe, one spade, one axe and one hoe).</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>70</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_016</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Dispense With This</name>
+    <detail>Construct a Dispenser.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>71</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_017</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Into The Nether</name>
+    <detail>Construct a Nether Portal.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>72</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_018</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Sniper Duel</name>
+    <detail>Kill a skeleton with an arrow from more than 50 meters.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>73</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_019</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Return to Sender</name>
+    <detail>Destroy a Ghast with a fireball.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>74</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_020</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Into Fire</name>
+    <detail>Relieve a Blaze of its rod.</detail>
     <icon>trophy_bronze.png</icon>
     <hidden>false</hidden>
     <progression>75</progression>
     <progressionmax>100</progressionmax>
   </trophy>
   <trophy>
-    <trophyid>MINE_BRONZE_002</trophyid>
+    <trophyid>MINE_BRONZE_021</trophyid>
     <trophytype>Bronze</trophytype>
-    <name>Total Beacon</name>
-    <detail>Build and place a beacon.</detail>
+    <name>Local Brewery</name>
+    <detail>Brew a potion.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>76</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_022</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>The End?</name>
+    <detail>Enter an End Portal.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>77</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_023</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Librarian</name>
+    <detail>Build some bookshelves to improve your enchantment table.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>78</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_024</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Adventuring Time</name>
+    <detail>Discover 17 of 40 biomes.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>79</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_025</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Repopulation</name>
+    <detail>Breed two cows with wheat.</detail>
     <icon>trophy_bronze.png</icon>
     <hidden>false</hidden>
     <progression>80</progression>
     <progressionmax>100</progressionmax>
   </trophy>
   <trophy>
-    <trophyid>MINE_BRONZE_003</trophyid>
+    <trophyid>MINE_BRONZE_026</trophyid>
     <trophytype>Bronze</trophytype>
-    <name>Enchanter</name>
-    <detail>Obtain experience and enchant your gear.</detail>
+    <name>Diamonds to you!</name>
+    <detail>Throw diamonds at another player.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>81</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_027</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Pork Chop</name>
+    <detail>Cook and eat a pork chop.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>82</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_028</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Passing the Time</name>
+    <detail>Play for 100 days.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>83</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_029</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Archer</name>
+    <detail>Kill a creeper with arrows.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>84</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_030</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>The Haggler</name>
+    <detail>Acquire 30 Emeralds by trading with villagers or mining.</detail>
     <icon>trophy_bronze.png</icon>
     <hidden>false</hidden>
     <progression>85</progression>
     <progressionmax>100</progressionmax>
   </trophy>
   <trophy>
-    <trophyid>MINE_BRONZE_004</trophyid>
+    <trophyid>MINE_BRONZE_031</trophyid>
     <trophytype>Bronze</trophytype>
-    <name>Special Delivery</name>
-    <detail>Deliver a gift using the trading system.</detail>
+    <name>Pot Planter</name>
+    <detail>Craft and place a Flower Pot.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>86</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_032</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>It's a Sign!</name>
+    <detail>Craft and place a sign.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>87</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_033</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Iron Belly</name>
+    <detail>Stop starvation using Rotten Flesh.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>88</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_034</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Have a Shearful Day</name>
+    <detail>Use Shears to obtain wool from a sheep.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>89</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_035</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Stayin' Frosty</name>
+    <detail>Swim in lava while having the Fire Resistance effect.</detail>
     <icon>trophy_bronze.png</icon>
     <hidden>false</hidden>
     <progression>90</progression>
     <progressionmax>100</progressionmax>
   </trophy>
   <trophy>
-    <trophyid>MINE_BRONZE_005</trophyid>
+    <trophyid>MINE_BRONZE_036</trophyid>
     <trophytype>Bronze</trophytype>
-    <name>Nether Tour</name>
-    <detail>Enter the Nether portal.</detail>
+    <name>Chestful of Cobblestone</name>
+    <detail>Mine 1,728 Cobblestone and place it in a chest.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>91</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_037</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Renewable Energy</name>
+    <detail>Smelt wood trunks using charcoal to make more charcoal.</detail>
     <icon>trophy_bronze.png</icon>
     <hidden>false</hidden>
     <progression>92</progression>
     <progressionmax>100</progressionmax>
   </trophy>
   <trophy>
-    <trophyid>MINE_BRONZE_006</trophyid>
+    <trophyid>MINE_BRONZE_038</trophyid>
     <trophytype>Bronze</trophytype>
-    <name>Blazing Procedure</name>
-    <detail>Kill the Ender Dragon.</detail>
+    <name>Music to my Ears</name>
+    <detail>Play a music disc in a Jukebox.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>93</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_039</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Body Guard</name>
+    <detail>Create an Iron Golem.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>94</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_040</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Iron Man</name>
+    <detail>Wear a full suit of Iron armour.</detail>
     <icon>trophy_bronze.png</icon>
     <hidden>false</hidden>
     <progression>95</progression>
     <progressionmax>100</progressionmax>
   </trophy>
   <trophy>
-    <trophyid>MINE_BRONZE_007</trophyid>
+    <trophyid>MINE_BRONZE_041</trophyid>
     <trophytype>Bronze</trophytype>
-    <name>Hero of the Village</name>
-    <detail>Survive a raid.</detail>
+    <name>Zombie Doctor</name>
+    <detail>Cure a zombie villager.</detail>
     <icon>trophy_bronze.png</icon>
     <hidden>false</hidden>
-    <progression>97</progression>
+    <progression>96</progression>
+    <progressionmax>100</progressionmax>
+  </trophy>
+  <trophy>
+    <trophyid>MINE_BRONZE_042</trophyid>
+    <trophytype>Bronze</trophytype>
+    <name>Lion Hunter</name>
+    <detail>Gain the trust of an Ocelot.</detail>
+    <icon>trophy_bronze.png</icon>
+    <hidden>false</hidden>
+    <progression>99</progression>
     <progressionmax>100</progressionmax>
   </trophy>
 </trophyconf>
