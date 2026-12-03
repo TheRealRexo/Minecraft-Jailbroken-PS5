@@ -1,4 +1,10 @@
-.DS_Store
-*.zip
+# APK files - must NOT be in repo (DMCA/copyright)
 *.apk
-eboot.bin
+*.apk/**
+*.zip
+*.bin
+*.log
+trace.txt
+.DS_Store
+__pycache__/
+*.pyc
