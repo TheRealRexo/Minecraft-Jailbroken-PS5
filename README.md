@@ -7,9 +7,9 @@ Homebrew app for jailbroken PS5s that runs **Minecraft Bedrock (Android)** via t
 This is a homebrew package that wraps the official Minecraft Bedrock APK to run on a modded PS5. The APK is not included — you must provide your own `minecraft.apk` and place it in the `game/` folder.
 
 ## Features
-
-- 🎮 Full Minecraft Bedrock Edition experience on PS5
+- 🎮 Native controller support
 - 🏆 51 trophies from PSNProfiles (bronze/silver/gold/platinum)
+- ✅ Fully working Trophie Detection Sytem based on Minecraft/xbox achievement system
 - 🖼️ Custom icon0.png and screenshots (pic0.dds, pic1.dds)
 - 🎯 NativeActivity based engine (not Unity/cocos)
 
