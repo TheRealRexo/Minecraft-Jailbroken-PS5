@@ -5,7 +5,7 @@
     <trophytype>Platinum</trophytype>
     <name>Awarded all trophies</name>
     <detail>All trophies have been awarded.</detail>
-    <icon>trophy_platinum.png</icon>
+    <icon>trophy_mine_plat_001.png</icon>
     <hidden>false</hidden>
     <progression>0</progression>
     <progressionmax>100</progressionmax>
@@ -15,7 +15,7 @@
     <trophytype>Gold</trophytype>
     <name>Getting an Upgrade</name>
     <detail>Construct a better pickaxe.</detail>
-    <icon>trophy_gold.png</icon>
+    <icon>trophy_mine_gold_001.png</icon>
     <hidden>false</hidden>
     <progression>10</progression>
     <progressionmax>100</progressionmax>
@@ -25,7 +25,7 @@
     <trophytype>Gold</trophytype>
     <name>DIAMONDS!</name>
     <detail>Acquire diamonds with your iron tools.</detail>
-    <icon>trophy_gold.png</icon>
+    <icon>trophy_mine_gold_002.png</icon>
     <hidden>false</hidden>
     <progression>20</progression>
     <progressionmax>100</progressionmax>
@@ -35,7 +35,7 @@
     <trophytype>Gold</trophytype>
     <name>The End.</name>
     <detail>Kill the Ender Dragon.</detail>
-    <icon>trophy_gold.png</icon>
+    <icon>trophy_mine_gold_003.png</icon>
     <hidden>false</hidden>
     <progression>30</progression>
     <progressionmax>100</progressionmax>
@@ -45,7 +45,7 @@
     <trophytype>Silver</trophytype>
     <name>Time to Mine!</name>
     <detail>Use planks and sticks to make a pickaxe.</detail>
-    <icon>trophy_silver.png</icon>
+    <icon>trophy_mine_silver_001.png</icon>
     <hidden>false</hidden>
     <progression>35</progression>
     <progressionmax>100</progressionmax>
@@ -55,7 +55,7 @@
     <trophytype>Silver</trophytype>
     <name>On A Rail</name>
     <detail>Travel by minecart to a point at least 500m in a single direction from where you started.</detail>
-    <icon>trophy_silver.png</icon>
+    <icon>trophy_mine_silver_002.png</icon>
     <hidden>false</hidden>
     <progression>40</progression>
     <progressionmax>100</progressionmax>
@@ -65,7 +65,7 @@
     <trophytype>Silver</trophytype>
     <name>Enchanter</name>
     <detail>Construct an Enchantment Table.</detail>
-    <icon>trophy_silver.png</icon>
+    <icon>trophy_mine_silver_003.png</icon>
     <hidden>false</hidden>
     <progression>45</progression>
     <progressionmax>100</progressionmax>
@@ -75,7 +75,7 @@
     <trophytype>Silver</trophytype>
     <name>Rainbow Collection</name>
     <detail>Gather all 16 colours of wool.</detail>
-    <icon>trophy_silver.png</icon>
+    <icon>trophy_mine_silver_004.png</icon>
     <hidden>false</hidden>
     <progression>50</progression>
     <progressionmax>100</progressionmax>
@@ -85,7 +85,7 @@
     <trophytype>Silver</trophytype>
     <name>Overkill</name>
     <detail>Deal nine hearts of damage in a single hit.</detail>
-    <icon>trophy_silver.png</icon>
+    <icon>trophy_mine_silver_005.png</icon>
     <hidden>false</hidden>
     <progression>55</progression>
     <progressionmax>100</progressionmax>
