@@ -6,7 +6,7 @@ Homebrew app for jailbroken PS5s that runs **Minecraft Bedrock (Android)** via t
 
 This is a homebrew package that wraps the official Minecraft Bedrock APK to run on a modded PS5. The APK is not included — you must provide your own `minecraft.apk` and place it in the `game/` folder.
 
-## Features (v1.2.0)
+## Features (v1.2.1)
 
 - 🎮 Full Minecraft Bedrock Edition experience on PS5 with native DualSense controller support
 - 🏆 **51 trophies** from PSNProfiles (bronze/silver/gold/platinum)
@@ -14,6 +14,7 @@ This is a homebrew package that wraps the official Minecraft Bedrock APK to run 
 - 📱 **QR Code Authentication** — Device-code OAuth flow with on-screen QR code (400×400px), no controller typing needed
 - 🔄 **Automatic Trophy Sync** — Background poller checks for new achievements every 5 minutes
 - 🛡️ **First-Sync Flood Protection** — Existing unlocks marked silently, only new achievements trigger popups
+- 🌐 **LAN Multiplayer Support** — UDP multicast + mDNS rules auto-applied; other devices join via same WiFi (see LAN_SETUP.md)
 - 🖼️ Custom icon0.png and screenshots (pic0.dds, pic1.dds)
 - 🎯 NativeActivity based engine (not Unity/cocos)
 - 📦 **Zero APK Modifications** — Trophy detection works with vanilla Minecraft APK
@@ -30,6 +31,11 @@ This is a homebrew package that wraps the official Minecraft Bedrock APK to run 
    - Sign in with your Microsoft/Xbox account
    - Authorization completes automatically
 7. Achievements will sync in the background; new unlocks trigger PS5 trophy popups
+8. **For LAN multiplayer** (one-time setup): from SSH on the PS5 run:
+   ```bash
+   cd /data/homebrew/PPSA26385 && chmod +x lan_network.sh && ./lan_network.sh
+   ```
+   Other devices on the same WiFi will see your world under 「Friends → Available Games」.
 
 ## File Structure
 
@@ -42,7 +48,7 @@ PPSA26385/
 │   │   ├── icon0.png                ← 1024×1024 home screen icon
 │   │   ├── pic0.dds                 ← Store screenshot 1
 │   │   └── pic1.dds                 ← Store screenshot 2
-│   ├── param.json                   ← PS5 app metadata (PPSA26385, v1.2.0)
+│   ├── param.json                   ← PS5 app metadata (PPSA26385, v1.2.1)
 │   ├── trophy/                      ← Trophy definitions (51 entries)
 │   ├── qr_encoder.py                ← Pure-Python QR code generator
 │   ├── xbl_auth.py                  ← Xbox Live OAuth2 device-code flow
@@ -62,6 +68,8 @@ PPSA26385/
 ├── game/
 │   └── minecraft.apk                ← Your Minecraft APK here
 ├── single_game.txt                  ← Package name matcher (com.mojang.minecraftpe)
+├── lan_network.sh                   ← One-time iptables setup for LAN multiplayer
+├── LAN_SETUP.md                     ← LAN multiplayer setup guide
 └── eboot.bin                        ← Hydroid Android runtime loader
 ```
 
