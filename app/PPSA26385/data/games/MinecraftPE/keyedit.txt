@@ -1,4 +1,0 @@
-[Keymap Editor Ready]
-# Delete this file after configuring your controls.
-# To use: place this file in data/games/MinecraftPE/ on your PS5,
-# launch Minecraft, hold Options > Keymap Editor.
