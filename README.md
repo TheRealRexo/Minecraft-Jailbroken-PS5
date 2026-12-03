@@ -76,7 +76,7 @@ PPSA26385/
 | Requirement | Detail |
 |---|---|
 | **APK format** | Single `.apk` file (not split/apkset/bundle) |
-| **Source** | Sideloaded from your Android device via `adb pull`, or downloaded as a full APK from a trusted mirror |
+| **Source** | Extracted from your Android device via `adb pull` |
 | **Minecraft version** | Any Bedrock Edition version works — Hydroid loads the APK dynamically at runtime |
 | **Architecture** | `arm64-v8a` only — do not use `armeabi-v7a` (32-bit) APKs |
 
