@@ -43,7 +43,7 @@ PPSA26385/
 ## Requirements
 
 - Jailbroken PS5 (any firmware supported by the Hydroid runtime)
-- Minecraft Bedrock Edition APK (`minecraft.apk`) — obtain from your own device or the Mojang website
+- Minecraft Bedrock Edition APK (`minecraft.apk`)
 
 ## License
 
