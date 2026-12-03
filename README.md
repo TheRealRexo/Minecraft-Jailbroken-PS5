@@ -65,6 +65,57 @@ PPSA26385/
 └── eboot.bin                        ← Hydroid Android runtime loader
 ```
 
+## APK Compatibility
+
+**This is the most common source of launch failures.** Hydroid requires a **single, unified APK** — it does not support split APKs or Play Store app bundles.
+
+### ✅ What Works
+
+| Requirement | Detail |
+|---|---|
+| **APK format** | Single `.apk` file (not split/apkset/bundle) |
+| **Source** | Sideloaded from your Android device via `adb pull`, or downloaded as a full APK from a trusted mirror |
+| **Minecraft version** | Pre-1.20 Bedrock editions are best supported. Versions 1.19.x – 1.20.x have been reported working. |
+| **Architecture** | `arm64-v8a` only — do not use `armeabi-v7a` (32-bit) APKs |
+
+### ❌ What Does Not Work
+
+| Issue | Symptom | Fix |
+|---|---|---|
+| **Split APK / App Bundle** | `no game entry point in the APK libraries` | Download a single universal APK instead |
+| **Wrong architecture** | Crash on launch / native library load failure | Use an `arm64-v8a` build |
+| **Very new versions (≥1.21)** | Unknown entry point / library mismatch | Try downgrading to a 1.19–1.20 release |
+| **Corrupt or incomplete APK** | Extraction succeeds but runtime fails | Re-download and verify file size |
+
+### How to Get a Compatible APK
+
+1. On your Android device (with USB debugging enabled):
+   ```bash
+   adb pull /data/app/com.mojang.minecraftpe-*/base.apk ~/Downloads/minecraft.apk
+   ```
+2. Verify it's a single file (not a directory or `.apkm`/`.xapk` bundle):
+   ```bash
+   file ~/Downloads/minecraft.apk
+   # Should say: Zip archive data, ...
+   ```
+3. Rename/copy to `game/minecraft.apk` inside the package folder.
+
+### Troubleshooting: "no game entry point in the APK libraries"
+
+If you see this error in `android.log` (typically around line 445), follow these steps:
+
+```
+# Check android.log for the exact error
+tail -n 20 /data/homebrew/PPSA26385/android.log
+```
+
+1. **Confirm it's a single APK** — run `unzip -l minecraft.apk | head -5`. If you see `split-base`, `split-configs`, etc., it's a split bundle and will not work.
+2. **Try a different Minecraft version** — older Bedrock builds (around 1.19.80 or 1.20.10) have better Hydroid compatibility.
+3. **Verify the APK isn't corrupt** — re-download from your device or a known-good source.
+4. **Check that `minecraft.apk` is in the right place** — it must be at `game/minecraft.apk` relative to the package root.
+
+---
+
 ## Requirements
 
 - Jailbroken PS5 (any firmware supported by the Hydroid runtime)
