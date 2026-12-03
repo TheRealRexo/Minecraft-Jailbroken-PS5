@@ -2,3 +2,5 @@ bytes=378849809
 name=Minecraft
 id=com.mojang.minecraftpe
 icons=2
+poll_trophies=true
+auth_required=true

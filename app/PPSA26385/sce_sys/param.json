@@ -10,7 +10,7 @@
     "conceptId": "26385",
     "contentBadgeType": 1,
     "contentId": "UP9000-PPSA26385_00-MINECRAFTBEDROCK",
-    "contentVersion": "01.010.001",
+    "contentVersion": "01.012.001",
     "downloadDataSize": 0,
     "gameIntent": {
         "permittedIntents": [
@@ -25,7 +25,7 @@
             "titleName": "Minecraft"
         }
     },
-    "masterVersion": "01.10",
+    "masterVersion": "01.12",
     "pubtools": {
         "creationDate": "2026-12-02 00:00:00",
         "loudnessSnd0": "-28.00",

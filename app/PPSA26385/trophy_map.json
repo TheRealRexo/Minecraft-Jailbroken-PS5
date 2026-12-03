@@ -1,0 +1,269 @@
+{
+  "_meta": {
+    "game": "Minecraft Bedrock Edition",
+    "title_id": "1739947436",
+    "total_trophies": 51,
+    "description": "Maps internal trophy IDs to Xbox Live achievement display names. Xbox IDs are auto-populated on first poll into trophy_cache.json.",
+    "note": "Use normalized English name (lowercase, trimmed) for matching. 'Benchmaking' is intentionally misspelled per Xbox Live data."
+  },
+  "trophies": {
+    "MINE_PLAT_001": {
+      "type": "Platinum",
+      "name": "Awarded all trophies",
+      "description": "All trophies have been awarded.",
+      "derived": true,
+      "condition": "all_base_unlocked"
+    },
+    "MINE_GOLD_001": {
+      "type": "Gold",
+      "name": "Getting an Upgrade",
+      "description": "Construct a better pickaxe."
+    },
+    "MINE_GOLD_002": {
+      "type": "Gold",
+      "name": "DIAMONDS!",
+      "description": "Acquire diamonds with your iron tools."
+    },
+    "MINE_GOLD_003": {
+      "type": "Gold",
+      "name": "The End.",
+      "description": "Kill the Ender Dragon."
+    },
+    "MINE_SILVER_001": {
+      "type": "Silver",
+      "name": "Time to Mine!",
+      "description": "Use planks and sticks to make a pickaxe."
+    },
+    "MINE_SILVER_002": {
+      "type": "Silver",
+      "name": "On A Rail",
+      "description": "Travel by minecart to a point at least 500m in a single direction from where you started."
+    },
+    "MINE_SILVER_003": {
+      "type": "Silver",
+      "name": "Enchanter",
+      "description": "Construct an Enchantment Table."
+    },
+    "MINE_SILVER_004": {
+      "type": "Silver",
+      "name": "Rainbow Collection",
+      "description": "Gather all 16 colours of wool."
+    },
+    "MINE_SILVER_005": {
+      "type": "Silver",
+      "name": "Overkill",
+      "description": "Deal nine hearts of damage in a single hit."
+    },
+    "MINE_BRONZE_001": {
+      "type": "Bronze",
+      "name": "Taking Inventory",
+      "description": "Open your inventory."
+    },
+    "MINE_BRONZE_002": {
+      "type": "Bronze",
+      "name": "Getting Wood",
+      "description": "Punch a tree until the block of wood pops out."
+    },
+    "MINE_BRONZE_003": {
+      "type": "Bronze",
+      "name": "Benchmarking",
+      "description": "Craft a workbench with four blocks of wooden planks.",
+      "xbox_alias": "benchmaking"
+    },
+    "MINE_BRONZE_004": {
+      "type": "Bronze",
+      "name": "Hot Topic",
+      "description": "Construct a furnace out of eight cobblestone blocks."
+    },
+    "MINE_BRONZE_005": {
+      "type": "Bronze",
+      "name": "Acquire Hardware",
+      "description": "Smelt an iron ingot."
+    },
+    "MINE_BRONZE_006": {
+      "type": "Bronze",
+      "name": "Time to Farm!",
+      "description": "Use planks and sticks to make a hoe."
+    },
+    "MINE_BRONZE_007": {
+      "type": "Bronze",
+      "name": "Bake Bread",
+      "description": "Turn wheat into bread."
+    },
+    "MINE_BRONZE_008": {
+      "type": "Bronze",
+      "name": "The Lie",
+      "description": "Bake a cake using wheat, sugar, milk and eggs!"
+    },
+    "MINE_BRONZE_009": {
+      "type": "Bronze",
+      "name": "Delicious Fish",
+      "description": "Catch and cook a fish!"
+    },
+    "MINE_BRONZE_010": {
+      "type": "Bronze",
+      "name": "Time to Strike!",
+      "description": "Use planks and sticks to make a sword."
+    },
+    "MINE_BRONZE_011": {
+      "type": "Bronze",
+      "name": "Monster Hunter",
+      "description": "Attack and destroy a monster."
+    },
+    "MINE_BRONZE_012": {
+      "type": "Bronze",
+      "name": "Cow Tipper",
+      "description": "Harvest some leather."
+    },
+    "MINE_BRONZE_013": {
+      "type": "Bronze",
+      "name": "When Pigs Fly",
+      "description": "Use a saddle to ride a pig, then have the pig get hurt from fall damage while riding it."
+    },
+    "MINE_BRONZE_014": {
+      "type": "Bronze",
+      "name": "Leader Of The Pack",
+      "description": "Befriend five wolves."
+    },
+    "MINE_BRONZE_015": {
+      "type": "Bronze",
+      "name": "MOAR Tools",
+      "description": "Construct one type of each tool (one pickaxe, one spade, one axe and one hoe)."
+    },
+    "MINE_BRONZE_016": {
+      "type": "Bronze",
+      "name": "Dispense With This",
+      "description": "Construct a Dispenser."
+    },
+    "MINE_BRONZE_017": {
+      "type": "Bronze",
+      "name": "Into The Nether",
+      "description": "Construct a Nether Portal."
+    },
+    "MINE_BRONZE_018": {
+      "type": "Bronze",
+      "name": "Sniper Duel",
+      "description": "Kill a skeleton with an arrow from more than 50 meters."
+    },
+    "MINE_BRONZE_019": {
+      "type": "Bronze",
+      "name": "Return to Sender",
+      "description": "Destroy a Ghast with a fireball."
+    },
+    "MINE_BRONZE_020": {
+      "type": "Bronze",
+      "name": "Into Fire",
+      "description": "Relieve a Blaze of its rod."
+    },
+    "MINE_BRONZE_021": {
+      "type": "Bronze",
+      "name": "Local Brewery",
+      "description": "Brew a potion."
+    },
+    "MINE_BRONZE_022": {
+      "type": "Bronze",
+      "name": "The End?",
+      "description": "Enter an End Portal."
+    },
+    "MINE_BRONZE_023": {
+      "type": "Bronze",
+      "name": "Librarian",
+      "description": "Build some bookshelves to improve your enchantment table."
+    },
+    "MINE_BRONZE_024": {
+      "type": "Bronze",
+      "name": "Adventuring Time",
+      "description": "Discover 17 of 40 biomes."
+    },
+    "MINE_BRONZE_025": {
+      "type": "Bronze",
+      "name": "Repopulation",
+      "description": "Breed two cows with wheat."
+    },
+    "MINE_BRONZE_026": {
+      "type": "Bronze",
+      "name": "Diamonds to you!",
+      "description": "Throw diamonds at another player."
+    },
+    "MINE_BRONZE_027": {
+      "type": "Bronze",
+      "name": "Pork Chop",
+      "description": "Cook and eat a pork chop."
+    },
+    "MINE_BRONZE_028": {
+      "type": "Bronze",
+      "name": "Passing the Time",
+      "description": "Play for 100 days."
+    },
+    "MINE_BRONZE_029": {
+      "type": "Bronze",
+      "name": "Archer",
+      "description": "Kill a creeper with arrows."
+    },
+    "MINE_BRONZE_030": {
+      "type": "Bronze",
+      "name": "The Haggler",
+      "description": "Acquire 30 Emeralds by trading with villagers or mining."
+    },
+    "MINE_BRONZE_031": {
+      "type": "Bronze",
+      "name": "Pot Planter",
+      "description": "Craft and place a Flower Pot."
+    },
+    "MINE_BRONZE_032": {
+      "type": "Bronze",
+      "name": "It's a Sign!",
+      "description": "Craft and place a sign."
+    },
+    "MINE_BRONZE_033": {
+      "type": "Bronze",
+      "name": "Iron Belly",
+      "description": "Stop starvation using Rotten Flesh."
+    },
+    "MINE_BRONZE_034": {
+      "type": "Bronze",
+      "name": "Have a Shearful Day",
+      "description": "Use Shears to obtain wool from a sheep."
+    },
+    "MINE_BRONZE_035": {
+      "type": "Bronze",
+      "name": "Stayin' Frosty",
+      "description": "Swim in lava while having the Fire Resistance effect."
+    },
+    "MINE_BRONZE_036": {
+      "type": "Bronze",
+      "name": "Chestful of Cobblestone",
+      "description": "Mine 1,728 Cobblestone and place it in a chest."
+    },
+    "MINE_BRONZE_037": {
+      "type": "Bronze",
+      "name": "Renewable Energy",
+      "description": "Smelt wood trunks using charcoal to make more charcoal."
+    },
+    "MINE_BRONZE_038": {
+      "type": "Bronze",
+      "name": "Music to my Ears",
+      "description": "Play a music disc in a Jukebox."
+    },
+    "MINE_BRONZE_039": {
+      "type": "Bronze",
+      "name": "Body Guard",
+      "description": "Create an Iron Golem."
+    },
+    "MINE_BRONZE_040": {
+      "type": "Bronze",
+      "name": "Iron Man",
+      "description": "Wear a full suit of Iron armour."
+    },
+    "MINE_BRONZE_041": {
+      "type": "Bronze",
+      "name": "Zombie Doctor",
+      "description": "Cure a zombie villager."
+    },
+    "MINE_BRONZE_042": {
+      "type": "Bronze",
+      "name": "Lion Hunter",
+      "description": "Gain the trust of an Ocelot."
+    }
+  }
+}
