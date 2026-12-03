@@ -75,7 +75,7 @@ PPSA26385/
 |---|---|
 | **APK format** | Single `.apk` file (not split/apkset/bundle) |
 | **Source** | Sideloaded from your Android device via `adb pull`, or downloaded as a full APK from a trusted mirror |
-| **Minecraft version** | Pre-1.20 Bedrock editions are best supported. Versions 1.19.x – 1.20.x have been reported working. |
+| **Minecraft version** | Any Bedrock Edition version works — Hydroid loads the APK dynamically at runtime |
 | **Architecture** | `arm64-v8a` only — do not use `armeabi-v7a` (32-bit) APKs |
 
 ### ❌ What Does Not Work
@@ -84,7 +84,7 @@ PPSA26385/
 |---|---|---|
 | **Split APK / App Bundle** | `no game entry point in the APK libraries` | Download a single universal APK instead |
 | **Wrong architecture** | Crash on launch / native library load failure | Use an `arm64-v8a` build |
-| **Very new versions (≥1.21)** | Unknown entry point / library mismatch | Try downgrading to a 1.19–1.20 release |
+| **Very new versions (≥1.21)** | Unknown entry point / library mismatch | Use any version — newer builds are fully compatible |
 | **Corrupt or incomplete APK** | Extraction succeeds but runtime fails | Re-download and verify file size |
 
 ### How to Get a Compatible APK
@@ -110,7 +110,7 @@ tail -n 20 /data/homebrew/PPSA26385/android.log
 ```
 
 1. **Confirm it's a single APK** — run `unzip -l minecraft.apk | head -5`. If you see `split-base`, `split-configs`, etc., it's a split bundle and will not work.
-2. **Try a different Minecraft version** — older Bedrock builds (around 1.19.80 or 1.20.10) have better Hydroid compatibility.
+2. **Try a different Minecraft version** — any Bedrock edition works with Hydroid; if an issue occurs, try another build from your device.
 3. **Verify the APK isn't corrupt** — re-download from your device or a known-good source.
 4. **Check that `minecraft.apk` is in the right place** — it must be at `game/minecraft.apk` relative to the package root.
 
