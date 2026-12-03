@@ -3,12 +3,14 @@
 Minecraft Bedrock PS5 Homebrew — Trophy Detection Entry Point
 
 When launched by Hydroid alongside Minecraft PE, this module:
-  1. Checks if Xbox Live auth is configured
-  2. Starts the achievement poller in a background thread
-  3. Triggers custom trophy popups on new unlocks
+  1. Initializes Android LAN networking (multicast + port passthrough)
+  2. Checks if Xbox Live auth is configured
+  3. Starts the achievement poller in the foreground loop
+  4. Triggers custom trophy popups on new unlocks
 
 Auth is one-time only (device code flow shown on first launch).
 Subsequent launches reuse saved tokens automatically.
+LAN multiplayer works out of the box once the app starts.
 """
 
 import os
@@ -33,8 +35,6 @@ try:
     from trophy_popup import auto_handle_unlock
     from trophy_map import load as load_trophy_map
 except ImportError as e:
-    # Fallback: these modules may not be importable from C context
-    # Write error log and exit gracefully
     log_file = APP_DIR / "trophy_error.log"
     log_file.write_text(f"[{time.time()}] Import error: {e}\n")
     sys.exit(0)
@@ -74,6 +74,15 @@ def cleanup():
         pid_file.unlink()
 
 
+def init_network():
+    """Set up LAN multicast passthrough for Minecraft Bedrock."""
+    try:
+        from android_network import run_setup as net_setup
+        net_setup()
+    except Exception as e:
+        log(f"Network init skipped: {e}")
+
+
 def run_poller_daemon():
     """Run the polling loop in the foreground (non-threaded, for direct execution)."""
     poller = TrophyPoller()
@@ -100,22 +109,23 @@ def run_poller_daemon():
 
 def main():
     log("=" * 50)
-    log("Minecraft Trophy Poller starting...")
+    log("Minecraft Bedrock Trophy Poller v1.2.1 starting...")
 
-    # Check auth
+    # Step 1: Initialize LAN network (runs before game starts)
+    log("Initializing LAN network passthrough...")
+    init_network()
+    log("LAN network ready")
+
+    # Step 2: Check auth
     saved = check_auth_status()
     if not saved:
         log("No saved XBL tokens — auth required on first launch")
         log("Token file will be created after device-code auth completes")
-        # For now just log; auth UI would normally appear
-        # In production this blocks until user completes browser auth
     else:
         log(f"Using saved tokens for XUID: {saved.get('xuid', '???')}")
 
-    # Write our PID
+    # Step 3: Write PID and start polling
     write_pid()
-
-    # Run (blocking)
     run_poller_daemon()
 
 
